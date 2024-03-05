@@ -5,7 +5,6 @@
 
 
 
-
 # Tabella
 | Dispositivi di protezione | Porta man | Porta auto |
 --- | --- | ---
